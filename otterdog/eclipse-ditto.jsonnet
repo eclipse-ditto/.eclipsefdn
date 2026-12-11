@@ -33,6 +33,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       has_discussions: true,
       has_wiki: false,
       homepage: "https://eclipse.dev/ditto/",
+      private_vulnerability_reporting_enabled: true,
       topics+: [
         "digital-shadow",
         "digital-twin",
@@ -72,6 +73,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       description: "Eclipse Ditto™: Digital Twin framework - Benchmark tool",
       has_wiki: false,
       homepage: "https://eclipse.dev/ditto/",
+      private_vulnerability_reporting_enabled: true,
       topics+: [
         "benchmark",
         "eclipse-ditto",
@@ -91,6 +93,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       description: "Eclipse Ditto™: Digital Twin framework - Client SDKs for Java and JavaScript",
       has_wiki: false,
       homepage: "https://eclipse.org/ditto",
+      private_vulnerability_reporting_enabled: true,
       topics+: [
         "client-sdks",
         "ditto-clients",
@@ -153,6 +156,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       has_projects: false,
       has_wiki: false,
       homepage: "https://eclipse.org/ditto",
+      private_vulnerability_reporting_enabled: true,
       topics+: [
         "eclipse-ditto",
         "examples",
@@ -176,6 +180,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       description: "Eclipse Ditto™: Digital Twin framework - Model Context Protocol (MCP) server",
       has_wiki: false,
       homepage: "https://eclipse.dev/ditto/",
+      private_vulnerability_reporting_enabled: true,
       topics+: [
         "eclipse-ditto",
         "mcp",
@@ -193,6 +198,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       description: "Eclipse Ditto™: Digital Twin framework - Testing repository",
       has_wiki: false,
       homepage: "",
+      private_vulnerability_reporting_enabled: true,
       web_commit_signoff_required: false,
       workflows+: {
         default_workflow_permissions: "write",
@@ -211,6 +217,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
       },
     },
     orgs.newRepo('ditto-wot-tooling') {
+      private_vulnerability_reporting_enabled: true,
     },
     orgs.newRepo('dittoctl') {
       allow_merge_commit: true,
