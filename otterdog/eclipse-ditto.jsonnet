@@ -110,6 +110,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
     orgs.newRepo('ditto-clients-golang') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       default_branch: "master",
       delete_branch_on_merge: false,
       description: "Eclipse Ditto™: Digital Twin framework - Client SDK for Golang",
@@ -128,6 +129,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
     orgs.newRepo('ditto-clients-python') {
       allow_merge_commit: true,
       allow_update_branch: false,
+      archived: true,
       default_branch: "master",
       delete_branch_on_merge: false,
       description: "Eclipse Ditto™: Digital Twin framework - Client SDK for Python",
