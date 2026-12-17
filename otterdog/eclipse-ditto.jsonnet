@@ -242,7 +242,12 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
         default_workflow_permissions: "write",
       },
       environments: [
-        orgs.newEnvironment('pypi'),
+        orgs.newEnvironment('pypi') {
+          deployment_branch_policy: "selected",
+          branch_policies+: [
+            "tag:v*",
+          ],
+        },
       ],
     },
   ],
